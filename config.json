@@ -12,6 +12,19 @@
         "pvr": true,
         "district": true
       }
+    },
+    {
+      "id": "2",
+      "movie": "DUNE PART THREE",
+      "theater": "PVR Providence Mall",
+      "city": "pondicherry",
+      "city_code": "POND",
+      "target_date": "2026-12-16",
+      "platforms": {
+        "bms": true,
+        "pvr": true,
+        "district": true
+      }
     }
   ],
   "city": "pondicherry",
