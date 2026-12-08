@@ -22,10 +22,10 @@ on:
       - 'state.json'
       - 'README.md'
 
-# Ensure only one monitor run is active at a time; cancels old runs if config updates
+# Ensure only one monitor run is active at a time; immediately cancel old run only on config/code push
 concurrency:
   group: movie-ticket-monitor
-  cancel-in-progress: true
+  cancel-in-progress: ${{ github.event_name == 'push' }}
 
 env:
   TZ: 'Asia/Kolkata'
