@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-12-16T13:17:41.072211+05:30",
+  "last_check": "2026-12-16T13:45:55.511874+05:30",
   "alerted": {
     "bookmyshow|scene|pvr providence mall|2026-11-21": {
       "timestamp": "2026-11-20T20:13:07.497898+05:30",
@@ -28,6 +28,40 @@
         "23 Nov - 10:45 PM"
       ],
       "booking_url": "https://in.bookmyshow.com/movies/pondicherry/om-operation-mole/buytickets/ET00504901/20261123",
+      "notification_results": {
+        "telegram": true,
+        "ntfy": true
+      }
+    },
+    "bookmyshow|dune: part three|pvr providence mall|2026-12-18": {
+      "timestamp": "2026-12-16T13:35:43.910452+05:30",
+      "movie": "Dune: Part Three",
+      "theater": "PVR Providence Mall",
+      "platform": "BookMyShow",
+      "showtimes": [
+        "18 Dec - 11:45 AM",
+        "18 Dec - 03:00 PM",
+        "18 Dec - 06:30 PM",
+        "18 Dec - 10:00 PM"
+      ],
+      "booking_url": "https://in.bookmyshow.com/movies/pondicherry/dune-part-three/buytickets/ET00491771/20261218",
+      "notification_results": {
+        "telegram": true,
+        "ntfy": true
+      }
+    },
+    "bookmyshow|dune: part three|pvr providence mall|2026-12-16": {
+      "timestamp": "2026-12-16T13:35:45.758697+05:30",
+      "movie": "Dune: Part Three",
+      "theater": "PVR Providence Mall",
+      "platform": "BookMyShow",
+      "showtimes": [
+        "16 Dec - 11:45 AM",
+        "16 Dec - 03:00 PM",
+        "16 Dec - 06:30 PM",
+        "16 Dec - 10:00 PM"
+      ],
+      "booking_url": "https://in.bookmyshow.com/movies/pondicherry/dune-part-three/buytickets/ET00491771/20261216",
       "notification_results": {
         "telegram": true,
         "ntfy": true
